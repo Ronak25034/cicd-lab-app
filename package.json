@@ -1,0 +1,14 @@
+{
+  "name": "cicd-lab-app",
+  "version": "1.0.0",
+  "description": "Node.js CI/CD lab application",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "lint": "node --check src/app.js && node --check src/server.js"
+  }
+}
